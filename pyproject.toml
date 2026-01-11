@@ -1,0 +1,17 @@
+[project]
+name = "iphone-to-gphotos"
+version = "0.1.0"
+description = "Convert iPhone Live Photos to Google Motion Photos"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "click>=8.3.1",
+    "rich>=14.2.0",
+]
+
+[project.scripts]
+iphone-to-gphotos = "iphone_to_gphotos.cli:cli"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
